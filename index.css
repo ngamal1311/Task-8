@@ -1,0 +1,19 @@
+.card {
+    width: 200px;
+    height: 300px;
+    margin: 20px;
+    background-color : #163832;
+    color : #DAF1DE;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid #DAF1DE;
+    border-radius: 20px;
+}
+.head {
+    padding: 2px;
+    text-align: left;
+}
+.pargraph {
+    line-height: 30px;
+}
